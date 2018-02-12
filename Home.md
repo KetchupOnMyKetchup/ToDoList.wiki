@@ -23,11 +23,11 @@ The tutorial will be broken up into the following sections:
 * Basic understanding of DevOps and the Build & Release processes (I will explaining why to do DevOps or what it is, I will explain how to implement it).
 
 **Timing Estimates to complete full tutorial:**
-Senior dev with Azure and VSTS experience: 1 hour
-Senior dev with no Azure and VSTS experience: 2 - 4 hours
-Junior dev: 4 - 8 hours
+* Senior dev with Azure and VSTS experience: 1 hour
+* Senior dev with no Azure and VSTS experience: 2 - 4 hours
+* Junior dev: 4 - 8 hours
 
 **Azure Credit Costs for parts 04-06 (total is  per month):**
-Each Basic DB costs $5 per month
-Basic App Services cost $0 (free)
-VSTS account costs $0 for up to 5 Basic users (free) 
+* Each Basic DB costs  per month
+* Basic App Services cost  (free)
+* VSTS account costs  for up to 5 Basic users (free) 
