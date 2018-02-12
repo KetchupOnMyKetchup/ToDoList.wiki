@@ -1,10 +1,10 @@
 # Introduction and Welcome
 This is a simple proof of concept to display an Azure App Service website communicating with an API project, which communicates to an Azure SQL back-end. The app is a To-Do application based on Microsoft's To-Do List app, but adapted for Azure deploy and to Visual Studio 2017 Preview. The project's technology stack is C#, Angular JS, and SQL. 
 
-The tutorial can be completed in full, or partially.  
-* I would recommend if you are uninterested in Azure or are a junior developing learning to code to simply go through Parts 01-03 to understand how applications are setup.  
-* If you are a senior developer seeking to learn Azure and the CI/CD process (and you already know Swagger and Dapper), you can do Parts 01 and 04-07.  
-* If you are a senior developer seeking to learn Azure and the CI/CD process, and you already know how to deploy to Azure manually and are only interested in the CI/CD process (and you already know Swagger and Dapper), you can do Parts 01 and 06-07.  
+The tutorial can be completed in full, or partially. Here are the partial paths: 
+* If you are uninterested in Azure or are a junior developing learning to code to simply go through Parts 01-03 to understand how applications are setup.  
+* If you are seeking to learn Azure and the CI/CD process (and you already know Swagger and Dapper), you can do Parts 01 and 04-07.  
+* If you are seeking to learn Azure and the CI/CD process, and you already know how to deploy to Azure manually and are only interested in the CI/CD process (and you already know Swagger and Dapper), you can do Parts 01 and 06-07.  
 
 _Note: Parts 02-03 are optional and purely informational if you would like to learn how to use Swagger or Dapper. Swagger is a useful tool for API management and testing by directly accessing the API endpoints. Dapper is a micro-ORM that is very lightweight and makes accessing the database faster with much less code._
 
