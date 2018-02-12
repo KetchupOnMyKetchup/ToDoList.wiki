@@ -7,7 +7,7 @@ The tutorial can be completed in full, or partially.
 _Note: Parts 02-03 are optional and purely informational if you would like to learn how to use Swagger or Dapper. Swagger is a useful tool for API management and testing by directly accessing the API endpoints. Dapper is a micro-ORM that is very lightweight and makes accessing the database faster with much less code._
 
 
-The tutorial will be broken up into the following sections: 
+# The tutorial will be broken up into the following sections: 
 * **00 Prerequisites, Timing, and Cost:** I will explain all of the software and accounts required to complete this tutorial. 
 * **01 Local Setup:** Locally connect a front-end website to an API, and connect the API to a SQL Server
 * **02 Swagger (optional):** Learn how to use Swagger for API management
