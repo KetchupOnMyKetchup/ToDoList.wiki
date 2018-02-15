@@ -1,4 +1,18 @@
 1. Go to portal.azure.com
-2. Create a new resource
+2. Create a new resource, search for App Service Plan and click Create.
+      ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/1.jpg?raw=true)
+
 3. Create an App Service Plan
-Create a 
+      ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/2.jpg?raw=true)
+
+4. Create a new resource, search for Web App and click Create.
+      ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/3.jpg?raw=true)
+
+5. Create a Web App. 
+      ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/4.jpg?raw=true)
+
+6.  Create a new resource, search for API App and click Create.
+      ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/5.jpg?raw=true)
+
+7.  Create a new resource, search for API App and click Create.
+      ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/6.jpg?raw=true)
