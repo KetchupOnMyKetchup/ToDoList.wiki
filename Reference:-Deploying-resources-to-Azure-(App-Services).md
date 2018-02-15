@@ -2,19 +2,19 @@
 2. Create a new resource, search for App Service Plan and click Create.
       ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/1.jpg?raw=true)
 
-3. Create an App Service Plan
+3. Create an App Service Plan. 
 
       ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/2.jpg?raw=true)
 
 4. Create a new resource, search for Web App and click Create.
       ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/3.jpg?raw=true)
 
-5. Create a Web App. 
+5. Create a Web App. Name it anything you like, make sure you include 'angular' somehow so you know it's the front end app. 
 
       ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/4.jpg?raw=true)
 
 6.  Create a new resource, search for API App and click Create.
       ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/5.jpg?raw=true)
 
-7.  Create a new resource, search for API App and click Create.
+7.  Create an API App. Name it anything you like, make sure you include 'api' somehow so you know it's the front end app. 
       ![Alt text](https://github.com/catenn/ToDoList/blob/master/Images/Azure/6.jpg?raw=true)
