@@ -1,1 +1,1 @@
-Documentation and project created by Crystal Tenn and Viktor Dikov.  Feel free to use this project as you wish!  We just want to help others learn :)
+Tutorial project created by Crystal Tenn and Viktor Dikov.  Feel free to use this project as you wish!  We just want to help others learn :)
